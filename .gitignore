@@ -1,0 +1,4 @@
+__pycache__/
+out/
+extra_figures/*.pdf
+extra_figures/*.png
